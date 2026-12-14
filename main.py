@@ -55,7 +55,7 @@ def process_workqueue(
                     "Fejl",
                     {"Brugernavn": data["initials"], "Fejl": str(e)},
                 )
-                boss.marker_bruger_som_slettet(data["id"])
+                
                 tracker.track_partial_task(proces_navn)
 
 
